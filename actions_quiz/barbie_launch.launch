@@ -1,0 +1,7 @@
+<launch>
+    <node pkg="actions_quiz"
+          type="barbie_drone_action_server.py"
+          name="barbie_drone_action_server"
+          output="screen"
+    />
+</launch>
