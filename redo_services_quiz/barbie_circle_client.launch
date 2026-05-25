@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <node pkg="redo_services_quiz"
+          type="barbie_client.py"
+          name="barbie_service_server"
+          output="screen"/>
+</launch>
